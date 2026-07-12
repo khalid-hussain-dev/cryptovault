@@ -131,6 +131,17 @@ const Register = ({ onToggleView }) => {
           </button>
         </div>
       </div>
+
+      {/* Footer socials */}
+      <footer className="absolute bottom-4 left-0 right-0 text-center text-[11px] text-[#A8ADB2] z-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 px-6">
+        <span>&copy; {new Date().getFullYear()} CryptoVault. Created by Khalid Hussain.</span>
+        <div className="flex gap-4">
+          <a href="https://play.google.com/store/apps/developer?id=13+Dimensions+Studio" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">Play Store</a>
+          <a href="https://www.linkedin.com/in/khalid-hussain-dev" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">LinkedIn</a>
+          <a href="https://github.com/khalid-hussain-dev" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">GitHub</a>
+          <a href="mailto:sheikhkhalidhussain1234@gmail.com" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">Email</a>
+        </div>
+      </footer>
     </div>
   );
 };

@@ -108,6 +108,27 @@ const Layout = ({ currentTab, setCurrentTab, children }) => {
         <main className="flex-grow p-8 max-w-7xl w-full mx-auto z-10">
           {children}
         </main>
+
+        {/* Footer */}
+        <footer className="border-t border-[#E76F51]/10 bg-[#171717]/40 backdrop-blur-sm py-6 px-8 z-10 text-center text-xs text-[#A8ADB2] shrink-0 mt-auto">
+          <div className="max-w-7xl w-full mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; {new Date().getFullYear()} CryptoVault. Created by Khalid Hussain.</p>
+            <div className="flex flex-wrap items-center justify-center gap-6">
+              <a href="https://play.google.com/store/apps/developer?id=13+Dimensions+Studio" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">
+                Play Store
+              </a>
+              <a href="https://www.linkedin.com/in/khalid-hussain-dev" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">
+                LinkedIn
+              </a>
+              <a href="https://github.com/khalid-hussain-dev" target="_blank" rel="noopener noreferrer" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">
+                GitHub
+              </a>
+              <a href="mailto:sheikhkhalidhussain1234@gmail.com" className="hover:text-[#F4A261] transition-colors duration-300 font-medium">
+                Email
+              </a>
+            </div>
+          </div>
+        </footer>
       </div>
     </div>
   );

@@ -2,15 +2,15 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-// Your web app's Firebase configuration
+// Read configuration from environment variables for security and deployment flexibility
 const firebaseConfig = {
-  apiKey: "AIzaSyCRL6Gt0pD3LNOfBoEyYpC8QQj3BE9bLBc",
-  authDomain: "cryptovault-4f2de.firebaseapp.com",
-  projectId: "cryptovault-4f2de",
-  storageBucket: "cryptovault-4f2de.firebasestorage.app",
-  messagingSenderId: "972646323201",
-  appId: "1:972646323201:web:c1c66dfceb7a4c0a7d1c00",
-  measurementId: "G-KXSC78QZ7D"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
