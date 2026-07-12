@@ -1,0 +1,48 @@
+PROJECT PROPOSAL
+CryptoVault: Interactive Cryptography & Secure File Protection System
+Introduction
+
+Cryptography plays a critical role in securing digital communications and protecting sensitive information from unauthorized access. Although various encryption algorithms and security mechanisms are studied academically, students often lack practical tools that allow them to experiment with these concepts interactively.
+
+CryptoVault is an integrated cryptography platform that combines educational cryptographic demonstrations with practical security utilities. The system enables users to encrypt and decrypt text, secure files using modern encryption algorithms, generate and verify digital signatures, and explore the working principles of various cryptographic techniques through an intuitive graphical interface.
+
+Objectives
+Implement classical and modern cryptographic algorithms.
+Provide a user-friendly platform for encryption and decryption operations.
+Enable secure file protection using industry-standard encryption techniques.
+Demonstrate digital signature generation and verification.
+Help users understand cryptographic concepts through visual representations.
+Create a practical cybersecurity utility aligned with Cryptography and Network Security coursework.
+Proposed Features
+Text Encryption Studio
+Caesar Cipher
+Additive Cipher
+Multiplicative Cipher
+Affine Cipher
+Vigenère Cipher
+Rail Fence Cipher
+AES Encryption
+RSA Encryption
+Secure File Protection
+File Encryption
+File Decryption
+AES-Based Protection
+Hybrid Encryption Support
+Digital Signature Center
+SHA-256 Hash Generation
+RSA Digital Signatures
+Signature Verification
+Integrity Validation
+Cryptography Visualizer
+Step-by-step encryption process
+Cipher transformation visualization
+Key usage demonstration
+Encryption workflow explanation
+Algorithm Comparison Hub
+Security comparison
+Key length comparison
+Performance comparison
+Educational reference material
+Expected Outcome
+
+The final system will provide a complete cryptography toolkit that combines practical security functionality with educational visualization, allowing users to understand, experiment with, and apply cryptographic techniques through an interactive environment.

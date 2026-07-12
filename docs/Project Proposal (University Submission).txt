@@ -1,0 +1,5 @@
+**Project Title:**
+CryptoVault: Interactive Cryptography & Secure File Protection System
+
+**Project Description:**
+CryptoVault is a web-based cryptography platform that enables users to perform encryption, decryption, secure file protection, and digital signature operations through an interactive graphical interface. The system supports both classical and modern cryptographic algorithms, including Caesar Cipher, Vigenère Cipher, AES, and RSA. It also provides educational visualizations to help users understand how different encryption techniques work. By combining practical security tools with cryptographic learning features, CryptoVault serves as a comprehensive solution for exploring and applying concepts of Cryptography and Network Security.

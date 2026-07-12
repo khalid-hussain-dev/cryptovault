@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0D0D0D;
+  --color-panel: #171717;
+  --color-primary: #E76F51;
+  --color-secondary: #F4A261;
+  --color-success: #2A9D8F;
+  --color-warning: #E9C46A;
+  --color-error: #D62828;
+  --color-primary-text: #F8F9FA;
+  --color-secondary-text: #A8ADB2;
+  
+  --font-sans: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0D0D;
+}
+::-webkit-scrollbar-thumb {
+  background: #2E2E2E;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E76F51;
+}
+
+body {
+  background-color: #0D0D0D;
+  color: #F8F9FA;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* Custom glassmorphism or special cards classes */
+.glass-panel {
+  background: rgba(23, 23, 23, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(231, 111, 81, 0.15);
+}
+
+.glass-panel:hover {
+  border-color: rgba(231, 111, 81, 0.3);
+  box-shadow: 0 0 15px rgba(231, 111, 81, 0.05);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #E76F51 0%, #F4A261 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-glow {
+  box-shadow: 0 0 10px rgba(231, 111, 81, 0.2);
+}
