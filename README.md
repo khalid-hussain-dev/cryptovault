@@ -12,6 +12,7 @@ To assist students, testers, and examiners, we have created comprehensive guides
 2.  **[User Guide](file:///e:/CryptoVault/docs/USER_GUIDE.md)**: Detailed step-by-step instructions on how to use every screen, button, and function within the application.
 3.  **[Viva & Presentation Guide](file:///e:/CryptoVault/docs/VIVA_GUIDE.md)**: Introduction pitch scripts, project walkthrough guides, and common viva questions with answers.
 4.  **[Demo Keys & Test Vectors](file:///e:/CryptoVault/docs/DEMO_KEYS.md)**: Pre-generated keys, passphrases, ciphertexts, and signatures so you can test decryption and verification instantly.
+5.  **[Render Deployment Guide](file:///e:/CryptoVault/docs/RENDER_DEPLOYMENT.md)**: Step-by-step instructions to configure, whitelist, and deploy the application frontend and backend onto Render.
 
 ---
 
